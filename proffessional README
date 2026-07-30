@@ -1,0 +1,134 @@
+# 🍽️ Restaurant Data Analysis using Python
+
+## 📌 Project Overview
+
+This project performs **Exploratory Data Analysis (EDA)** on a restaurant dataset using **Python**. The objective is to clean the data, analyze restaurant trends, and create meaningful visualizations using **Pandas**, **Matplotlib**, and **Seaborn**.
+
+---
+
+## 🎯 Objectives
+
+- Load and understand the dataset
+- Clean missing and unnecessary data
+- Analyze restaurant ratings and costs
+- Explore restaurant types and cuisines
+- Visualize trends using charts
+- Generate useful business insights
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook (VS Code)
+
+---
+
+## 📂 Dataset Information
+
+The dataset contains **7,105 restaurant records** with information such as:
+
+- Restaurant Name
+- Restaurant Type
+- Rating
+- Number of Ratings
+- Average Cost for Two
+- Online Order Availability
+- Table Booking
+- Cuisine Type
+- Area
+- Local Address
+
+---
+
+## 📊 Analysis Performed
+
+- ✅ Data Cleaning
+- ✅ Missing Value Analysis
+- ✅ Dataset Exploration
+- ✅ Restaurant Type Analysis
+- ✅ Rating Distribution
+- ✅ Top Cuisines Analysis
+- ✅ Online Order Analysis
+- ✅ Table Booking Analysis
+- ✅ Area-wise Restaurant Analysis
+- ✅ Correlation Heatmap
+
+---
+
+## 📈 Key Insights
+
+- Most restaurants have ratings between **3.5 and 4.0**.
+- A few restaurant types dominate the dataset.
+- Online ordering is available in many restaurants.
+- Some cuisines are significantly more popular than others.
+- A small number of restaurants have missing ratings and cost information.
+
+---
+
+## 📷 Visualizations
+
+The project includes:
+
+- Bar Charts
+- Histogram
+- Pie Charts
+- Box Plot
+- Count Plot
+- Correlation Heatmap
+
+---
+
+## 🚀 How to Run
+
+1. Clone this repository.
+2. Install the required libraries:
+
+```bash
+pip install pandas matplotlib seaborn
+```
+
+3. Open the Jupyter Notebook:
+
+```
+Restaurant_Data_Analysis.ipynb
+```
+
+4. Run all cells.
+
+---
+
+## 📁 Project Structure
+
+```
+Restaurant-Data-Analysis/
+│── Restaurant_Data_Analysis.ipynb
+│── dataset.csv
+│── README.md
+│── requirements.txt
+└── images/
+```
+
+---
+
+## 💡 Future Improvements
+
+- Build an interactive dashboard using Streamlit or Power BI.
+- Add location-based analysis.
+- Create a restaurant recommendation system.
+- Perform sentiment analysis using restaurant reviews.
+
+---
+
+## 👩‍💻 Author
+
+**Mizba**
+
+Aspiring Data Analyst | Python | Pandas | Matplotlib | Seaborn | Data Visualization
+
+---
+
+⭐ If you found this project useful, please consider giving it a **Star** on GitHub!
